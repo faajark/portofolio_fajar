@@ -12,30 +12,30 @@ type ExperienceItem = {
 const experiences: ExperienceItem[] = [
   {
     id: 1,
-    period: "2024",
-    title: "Flappy Ninja",
-    description:
-      "Full-stack HTML5 game. Built with a focus on performance and compatibility.",
-    tech: ["Construct 3", "Canva"],
-    link: "https://github.com",
-  },
-  {
-    id: 2,
     period: "2026",
     title: "Metro Jaya Teknologi - Company Profile",
     description:
       "A company profile website designed to provide information about the company, showcase its products and services, and make contact information easily accessible. The website consists of a user-facing page and an admin dashboard, allowing administrators to manage company information, catalog content, and contact details.",
     tech: ["Php", "Laravel", "Bootstrap", "MySQL", "JavaScript"],
-    link: "https://github.com",
+    link: "",
   },
   {
-    id: 3,
+    id: 2,
     period: "2026",
     title: "Goverment agency information website",
     description:
       "A dynamic information website developed for the Housing and Settlement Agency of Bandar Lampung. The website provides public information about the agency, including its profile, available services, contact information, and office address. An admin dashboard allows authorized users to manage and update the website content.",
     tech: ["Php", "Laravel", "Bootstrap", "MySQL", "JavaScript"],
     link: "https://perbantuandisperkimlampung.site.je/",
+  },
+   {
+    id: 3,
+    period: "2026",
+    title: "Interactive 3D plastic mockup website",
+    description:
+      "An interactive 3D plastic mockup website designed to showcase and visualize plastic products in a realistic and engaging manner. The website allows users to interact with 3D models of plastic products, providing a detailed view of their design, texture, and features. It serves as a valuable tool for product presentations, marketing, and customer engagement.",
+    tech: ["react-three-fiber", "three.js", "React", "JavaScript",],
+    link: "https://gesut.vercel.app",
   },
 ];
 
