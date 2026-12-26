@@ -37,15 +37,6 @@ const experiences: ExperienceItem[] = [
     tech: ["Php", "Laravel", "Bootstrap", "MySQL", "JavaScript"],
     link: "https://perbantuandisperkimlampung.site.je/",
   },
-  {
-    id: 4,
-    period: "2026",
-    title: "BersihIn - On demand Cleaning Service App",
-    description:
-      "A mobile application that connects customers with household cleaning service providers through an on-demand service platform. Customers can find and request nearby cleaning partners, while service providers can offer and manage their services through the application. The system uses location-based services and the Nearest Neighbor algorithm to determine the closest available partner.",
-    tech: ["Flutter", "Dart", "Node.js", "REST API", "Supabase", "Firebase", "OpenStreetMap", "Figma"],
-    link: "https://drive.google.com/drive/folders/1vv-6ykMBdixzLH45oS3oaiNYpN_imZKm?usp=sharing",
-  },
 ];
 
 export function ExperienceSection() {
