@@ -11,13 +11,13 @@ type ExperienceItem = {
 
 const experiences: ExperienceItem[] = [
   {
-    id: 3,
+    id: 1,
     period: "2026",
-    title: "Metro Jaya Teknologi - Company Profile",
+    title: "Interactive 3D plastic mockup website",
     description:
-      "A company profile website designed to provide information about the company, showcase its products and services, and make contact information easily accessible. The website consists of a user-facing page and an admin dashboard, allowing administrators to manage company information, catalog content, and contact details.",
-    tech: ["Php", "Laravel", "Bootstrap", "MySQL", "JavaScript"],
-    link: "",
+      "An interactive 3D plastic mockup website designed to showcase and visualize plastic products in a realistic and engaging manner. The website allows users to interact with 3D models of plastic products, providing a detailed view of their design, texture, and features. It serves as a valuable tool for product presentations, marketing, and customer engagement.",
+    tech: ["react-three-fiber", "three.js", "React", "JavaScript",],
+    link: "https://gesut.vercel.app",
   },
   {
     id: 2,
@@ -29,14 +29,15 @@ const experiences: ExperienceItem[] = [
     link: "https://perbantuandisperkimlampung.site.je/",
   },
    {
-    id: 1,
+    id: 3,
     period: "2026",
-    title: "Interactive 3D plastic mockup website",
+    title: "Metro Jaya Teknologi - Company Profile",
     description:
-      "An interactive 3D plastic mockup website designed to showcase and visualize plastic products in a realistic and engaging manner. The website allows users to interact with 3D models of plastic products, providing a detailed view of their design, texture, and features. It serves as a valuable tool for product presentations, marketing, and customer engagement.",
-    tech: ["react-three-fiber", "three.js", "React", "JavaScript",],
-    link: "https://gesut.vercel.app",
+      "A company profile website designed to provide information about the company, showcase its products and services, and make contact information easily accessible. The website consists of a user-facing page and an admin dashboard, allowing administrators to manage company information, catalog content, and contact details.",
+    tech: ["Php", "Laravel", "Bootstrap", "MySQL", "JavaScript"],
+    link: "",
   },
+  
 ];
 
 export function ExperienceSection() {
