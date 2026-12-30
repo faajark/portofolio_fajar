@@ -11,7 +11,7 @@ type ExperienceItem = {
 
 const experiences: ExperienceItem[] = [
   {
-    id: 1,
+    id: 3,
     period: "2026",
     title: "Metro Jaya Teknologi - Company Profile",
     description:
@@ -29,7 +29,7 @@ const experiences: ExperienceItem[] = [
     link: "https://perbantuandisperkimlampung.site.je/",
   },
    {
-    id: 3,
+    id: 1,
     period: "2026",
     title: "Interactive 3D plastic mockup website",
     description:
